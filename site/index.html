@@ -257,10 +257,6 @@
     .about-copy .role { font-size: 12px; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; }
     .about-copy .role span { display: block; font-weight: 400; color: var(--muted); margin-top: 4px; }
     .about-copy p { color: var(--muted); max-width: 52ch; }
-    .about-stats { display: grid; grid-template-columns: repeat(3, auto); gap: 12px 40px; padding-top: 22px; border-top: 1px solid var(--line); }
-    .about-stats b { display: block; font-family: var(--display); font-size: 44px; font-weight: 400; line-height: 1; }
-    .about-stats span { font-size: 11px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
-    .verse { font-size: 11px; letter-spacing: .3em; text-transform: uppercase; color: var(--muted); }
 
     /* ---------- Policies ---------- */
     .policies-bg { background: var(--oat); }
@@ -289,7 +285,6 @@
     .training-grid { display: grid; grid-template-columns: .8fr 1.2fr; grid-template-areas: "photo main" "photo side"; gap: 14px; }
     .train-photo { grid-area: photo; position: relative; min-height: 460px; border-radius: 22px; overflow: hidden; background: #1a1716; }
     .train-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%; }
-    .train-photo .tag { position: absolute; left: 18px; bottom: 18px; background: var(--cream); color: var(--ink); }
     .train-main { grid-area: main; }
     .train-side { grid-area: side; }
     .train-main { border: 1px solid rgba(251,248,246,.16); border-radius: 22px; padding: clamp(28px, 4vw, 52px); display: flex; flex-direction: column; gap: 22px; align-items: flex-start; }
@@ -429,8 +424,6 @@
       .policy-grid, .vip-cards { grid-template-columns: 1fr; }
       .vip-cards { gap: 22px; margin-top: 10px; }
       .train-list { grid-template-columns: 1fr; }
-      .about-stats { grid-template-columns: repeat(3, 1fr); gap: 12px 16px; }
-      .about-stats b { font-size: 36px; }
       .footer-top { grid-template-columns: 1fr; }
       .tile-body { left: 12px; right: 12px; bottom: 12px; }
       .tile-body .tag { display: none; }
@@ -806,12 +799,6 @@
           <p class="role">Master lash &amp; brow artist<span>Licensed esthetician · Owner, Rie Artistry</span></p>
           <p>Rie Artistry is built on detail, comfort and lashes that look like you, only more. Cherie maps every set to your eye shape and lifestyle, keeps your natural lashes healthy, and makes sure you leave feeling like the best version of yourself.</p>
           <p>Beyond the chair, Cherie trains new artists through 1-on-1 lash training and mentors beauty professionals who are ready to build a business around their craft.</p>
-          <div class="about-stats">
-            <div><b>Lashes</b><span>Classic to mega</span></div>
-            <div><b>Brows</b><span>Lami &amp; ombré</span></div>
-            <div><b>Training</b><span>1-on-1</span></div>
-          </div>
-          <p class="verse">Matthew 6:33</p>
         </div>
       </div>
     </section>
@@ -873,7 +860,6 @@
         <div class="training-grid">
           <figure class="train-photo">
             <img src="images/training-class.jpg" width="900" height="1478" alt="Students practicing lash extensions on mannequin heads during a Rie Artistry training" loading="lazy">
-            <figcaption class="tag">Training in session</figcaption>
           </figure>
           <div class="train-main">
             <span class="tag" style="background:var(--butter);color:var(--ink)">1-on-1 · 6 hours</span>
