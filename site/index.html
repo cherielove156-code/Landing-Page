@@ -305,6 +305,7 @@
     .bp-art { flex: none; width: clamp(112px, 14vw, 190px); height: auto; }
 
     /* ---------- Booking ---------- */
+    .book-head { margin-top: clamp(64px, 9vw, 110px); }
     .booking-frame { background: var(--cream); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; min-height: 720px; }
     .booking-frame iframe { display: block; width: 100%; min-height: 720px; border: 0; }
     .booking-note { margin-top: 18px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 22px; font-size: 13px; color: var(--muted); text-align: center; }
@@ -803,53 +804,6 @@
       </div>
     </section>
 
-    <!-- ============ POLICIES ============ -->
-    <section class="section" id="policies" aria-labelledby="policies-title">
-      <div class="wrap">
-        <div class="section-head center">
-          <p class="eyebrow">Before you book</p>
-          <h2 class="display h-lg" id="policies-title">Booking policies</h2>
-          <p class="lede">Thank you for respecting my time and my other clients. Please read these before booking.</p>
-        </div>
-
-        <div class="policy-grid">
-          <article class="policy">
-            <div class="policy-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M14.8 9.2c-.5-1-1.6-1.6-2.8-1.6-1.6 0-2.8.9-2.8 2.1 0 2.9 5.8 1.5 5.8 4.5 0 1.2-1.3 2.2-3 2.2-1.3 0-2.5-.6-3-1.7M12 6v1.6M12 16.4V18"/></svg></div>
-            <h3>Deposit &amp; payment</h3>
-            <p>A $20 non-refundable deposit secures your appointment and is deducted from your total. The remaining balance is paid on the day of your appointment by cash, Zelle, Cash App, Apple Pay or Venmo. Cards are not accepted.</p>
-          </article>
-          <article class="policy">
-            <div class="policy-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4M9 15.5l2 2 4-4"/></svg></div>
-            <h3>Rescheduling</h3>
-            <p>Please reschedule at least 24 hours before your appointment. Otherwise your deposit will not transfer. No-call, no-shows are charged half of the remaining balance.</p>
-          </article>
-          <article class="policy">
-            <div class="policy-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
-            <h3>Late fees</h3>
-            <p>10 minutes late: $10 fee. 20 minutes late: your appointment is canceled. No-call, no-shows will be charged half of the remaining balance or may not be able to book again.</p>
-          </article>
-          <article class="policy">
-            <div class="policy-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5M4 4l16 16"/></svg></div>
-            <h3>No extra guests</h3>
-            <p>Please come alone. No extra guests or kids, so every client gets a calm, focused appointment.</p>
-          </article>
-        </div>
-
-        <div class="vip">
-          <div class="vip-intro">
-            <span class="swash">VIP</span>
-            <p class="display h-md">Need a different time?</p>
-            <p>Text <a href="sms:+19547784943">(954) 778-4943</a> for VIP bookings. VIP appointments include an added fee.</p>
-          </div>
-          <div class="vip-cards">
-            <div class="vip-card"><h3>After hours</h3><p>Appointments outside regular hours, 10 AM to 7 PM.</p></div>
-            <div class="vip-card"><h3>Squeeze in</h3><p>Same-day appointments when there's an opening.</p></div>
-            <div class="vip-card"><h3>Off days</h3><p>Requests for Tuesdays and Saturdays, by text.</p></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ============ TRAINING ============ -->
     <section class="section training" id="training" aria-labelledby="training-title">
       <div class="wrap">
@@ -890,10 +844,53 @@
       </div>
     </section>
 
-    <!-- ============ BOOKING ============ -->
+    <!-- ============ BOOKING (policies + calendar) ============ -->
     <section class="section" id="book" aria-labelledby="book-title">
       <div class="wrap">
-        <div class="section-head center">
+        <!-- Policies sit right above the calendar so clients read them first -->
+        <div class="section-head center" id="policies">
+          <p class="eyebrow">Before you book</p>
+          <h2 class="display h-lg" id="policies-title">Booking policies</h2>
+          <p class="lede">Thank you for respecting my time and my other clients. Please read these before booking.</p>
+        </div>
+
+        <div class="policy-grid">
+          <article class="policy">
+            <div class="policy-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M14.8 9.2c-.5-1-1.6-1.6-2.8-1.6-1.6 0-2.8.9-2.8 2.1 0 2.9 5.8 1.5 5.8 4.5 0 1.2-1.3 2.2-3 2.2-1.3 0-2.5-.6-3-1.7M12 6v1.6M12 16.4V18"/></svg></div>
+            <h3>Deposit &amp; payment</h3>
+            <p>A $20 non-refundable deposit secures your appointment and is deducted from your total. The remaining balance is paid on the day of your appointment by cash, Zelle, Cash App, Apple Pay or Venmo. Cards are not accepted.</p>
+          </article>
+          <article class="policy">
+            <div class="policy-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4M9 15.5l2 2 4-4"/></svg></div>
+            <h3>Rescheduling</h3>
+            <p>Please reschedule at least 24 hours before your appointment. Otherwise your deposit will not transfer. No-call, no-shows are charged half of the remaining balance.</p>
+          </article>
+          <article class="policy">
+            <div class="policy-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <h3>Late fees</h3>
+            <p>10 minutes late: $10 fee. 20 minutes late: your appointment is canceled. No-call, no-shows will be charged half of the remaining balance or may not be able to book again.</p>
+          </article>
+          <article class="policy">
+            <div class="policy-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5M4 4l16 16"/></svg></div>
+            <h3>No extra guests</h3>
+            <p>Please come alone. No extra guests or kids, so every client gets a calm, focused appointment.</p>
+          </article>
+        </div>
+
+        <div class="vip">
+          <div class="vip-intro">
+            <span class="swash">VIP</span>
+            <p class="display h-md">Need a different time?</p>
+            <p>Text <a href="sms:+19547784943">(954) 778-4943</a> for VIP bookings. VIP appointments include an added fee.</p>
+          </div>
+          <div class="vip-cards">
+            <div class="vip-card"><h3>After hours</h3><p>Appointments outside regular hours, 10 AM to 7 PM.</p></div>
+            <div class="vip-card"><h3>Squeeze in</h3><p>Same-day appointments when there's an opening.</p></div>
+            <div class="vip-card"><h3>Off days</h3><p>Requests for Tuesdays and Saturdays, by text.</p></div>
+          </div>
+        </div>
+
+        <div class="section-head center book-head">
           <p class="eyebrow">Rie Artistry / Book online</p>
           <h2 class="display h-lg" id="book-title">Book your appointment</h2>
           <p class="lede">Pick your service, choose a time and pay your $20 deposit to lock it in.</p>
