@@ -225,6 +225,9 @@
     .row-book { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--ink); display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-size: 14px; transition: background-color .2s ease, color .2s ease; }
     .row-book:hover, .row:hover .row-book { background: var(--ink); color: var(--cream); }
 
+    .addon-tip { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px; padding: 14px 18px; border-radius: 14px; background: var(--butter); border: 1px solid #E8D58A; font-size: 14px; line-height: 1.55; color: var(--ink); }
+    .addon-tip b { font-weight: 800; }
+    .addon-tip-icon { flex: none; font-size: 13px; line-height: 1.7; }
     .addons { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
     .addons .eyebrow { margin-right: 6px; }
     .chip { padding: 7px 13px; border-radius: 999px; background: var(--cream); border: 1px solid var(--line); font-size: 12px; font-weight: 600; }
@@ -569,6 +572,7 @@
         </div>
 
         <div class="menu-card">
+          <p class="addon-tip"><span class="addon-tip-icon" aria-hidden="true">✦</span><span><b>Want lashes and brows, or a little extra?</b> Book your main service below, then choose add-ons like brow wax + tint, brow lamination or bottom lashes when you book.</span></p>
           <div class="tabs" role="tablist" aria-label="Service categories" hidden>
             <button class="tab" role="tab" id="tab-sets" aria-controls="panel-sets" aria-selected="true">Lash sets</button>
             <button class="tab" role="tab" id="tab-fills" aria-controls="panel-fills" aria-selected="false" tabindex="-1">Fills</button>
