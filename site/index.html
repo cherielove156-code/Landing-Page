@@ -1131,7 +1131,10 @@
         var b = a.brow;
         r.main = (a.time === 'late' ? 'late_' : '') + b; r.why = WHY[b];
         if (b === 'ombre') r.note = 'Your touch-up 4 to 8 weeks later is required. It\'s booked separately ($180).';
-        if (b === 'lami') { r.alt = 'waxtint'; r.altWhy = 'Want a clean shape and color instead?'; }
+        if (b === 'lami') {
+          r.note = 'Don\'t really have brow hairs? A wax + tint would be a better option. Lamination works by lifting and setting the hairs you already have.';
+          r.alt = a.time === 'late' ? 'late_waxtint' : 'waxtint'; r.altWhy = 'The better option if you don\'t have many brow hairs.';
+        }
         if (b === 'wax') { r.alt = 'waxtint'; r.altWhy = 'Add a tint for extra depth and fullness.'; }
         if (b === 'tint') { r.alt = 'waxtint'; r.altWhy = 'Want a cleaner shape too?'; }
         return r;
@@ -1157,6 +1160,7 @@
       if (a.goal === 'both' && a.addon) {
         var ad = ADDON[a.addon];
         r.note = (r.note ? r.note + ' ' : '') + 'For your brows, add ' + ad[0] + ' (+$' + ad[1] + ') when you book. You\'ll see add-ons after you pick your time.';
+        if (a.addon === 'lami') r.note += ' Don\'t really have brow hairs? Add Brow wax + tint (+$25) instead. It would be a better option.';
       }
       return r;
     }
