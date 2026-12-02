@@ -270,7 +270,12 @@
     /* ---------- Training (dark) ---------- */
     .training { background: var(--ink); color: var(--cream); }
     .training .eyebrow { color: rgba(251,248,246,.6); }
-    .training-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 14px; }
+    .training-grid { display: grid; grid-template-columns: .8fr 1.2fr; grid-template-areas: "photo main" "photo side"; gap: 14px; }
+    .train-photo { grid-area: photo; position: relative; min-height: 460px; border-radius: 22px; overflow: hidden; background: #1a1716; }
+    .train-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 70%; }
+    .train-photo .tag { position: absolute; left: 18px; bottom: 18px; background: var(--cream); color: var(--ink); }
+    .train-main { grid-area: main; }
+    .train-side { grid-area: side; }
     .train-main { border: 1px solid rgba(251,248,246,.16); border-radius: 22px; padding: clamp(28px, 4vw, 52px); display: flex; flex-direction: column; gap: 22px; align-items: flex-start; }
     .train-main .h-lg { color: var(--cream); }
     .train-main .h-lg em { font-style: normal; color: var(--blush); }
@@ -280,7 +285,7 @@
     .train-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 28px; width: 100%; padding-top: 22px; border-top: 1px solid rgba(251,248,246,.16); }
     .train-list li { font-size: 14px; display: flex; gap: 10px; color: rgba(251,248,246,.86); }
     .train-list li::before { content: "✦"; color: var(--butter); font-size: 11px; line-height: 2; }
-    .train-side { border-radius: 22px; background: var(--blush); color: var(--ink); padding: clamp(28px, 4vw, 44px); display: flex; flex-direction: column; gap: 18px; align-items: flex-start; justify-content: space-between; }
+    .train-side { border-radius: 22px; background: var(--blush); color: var(--ink); padding: clamp(28px, 4vw, 44px); display: flex; flex-direction: column; gap: 16px; align-items: flex-start; justify-content: space-between; }
     .train-side .eyebrow { color: var(--ink-soft); }
     .train-side .h-md { line-height: .95; }
     .train-side p { font-size: 14px; color: var(--ink-soft); }
@@ -384,6 +389,8 @@
       .hero-media { order: -1; aspect-ratio: 4 / 4.2; }
       .hero-copy { padding: 40px var(--gutter) 52px; }
       .intro, .about, .tagband-inner, .training-grid { grid-template-columns: 1fr; }
+      .training-grid { grid-template-areas: "photo" "main" "side"; }
+      .train-photo { min-height: 0; aspect-ratio: 4 / 3.4; }
       .tiles { grid-template-columns: repeat(2, 1fr); }
       .about-media { max-width: 440px; }
       .row { grid-template-columns: 1fr auto; grid-template-areas: "name price" "time book"; gap: 6px 14px; }
@@ -542,7 +549,7 @@
             <div class="tile-body"><span class="display">Busy Babe</span><span class="tag">60 min or less</span></div>
           </a>
           <a class="tile" href="#training">
-            <img src="images/lash-classic.jpg" width="900" height="900" alt="Close-up of a classic lash set" loading="lazy">
+            <img src="images/training-class.jpg" width="900" height="1478" alt="Students practicing lash extensions on mannequin heads" loading="lazy" style="object-position:50% 72%">
             <div class="tile-body"><span class="display">Training</span><span class="tag">1-on-1</span></div>
           </a>
         </div>
@@ -844,6 +851,10 @@
           <h2 class="display h-lg" id="training-title" style="color:var(--cream)">Join the industry</h2>
         </div>
         <div class="training-grid">
+          <figure class="train-photo">
+            <img src="images/training-class.jpg" width="900" height="1478" alt="Students practicing lash extensions on mannequin heads during a Rie Artistry training" loading="lazy">
+            <figcaption class="tag">Training in session</figcaption>
+          </figure>
           <div class="train-main">
             <span class="tag" style="background:var(--butter);color:var(--ink)">1-on-1 · 6 hours</span>
             <h3 class="display h-lg">Classic &amp; volume <em>lash training</em></h3>
