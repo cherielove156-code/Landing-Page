@@ -225,9 +225,21 @@
     .row-book { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--ink); display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-size: 14px; transition: background-color .2s ease, color .2s ease; }
     .row-book:hover, .row:hover .row-book { background: var(--ink); color: var(--cream); }
 
-    .addon-tip { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 24px; padding: 14px 18px; border-radius: 14px; background: var(--butter); border: 1px solid #E8D58A; font-size: 14px; line-height: 1.55; color: var(--ink); }
-    .addon-tip b { font-weight: 800; }
-    .addon-tip-icon { flex: none; font-size: 13px; line-height: 1.7; }
+    .addon-tip {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px;
+      width: fit-content; max-width: 100%; margin: 0 0 26px; padding: 12px 26px;
+      border-radius: 999px; border: 1px solid #E6D089;
+      background: radial-gradient(120% 160% at 15% 0%, #FBF3D2 0%, var(--butter) 55%, #EFDA8C 100%);
+      box-shadow: inset 0 0 0 4px rgba(251, 248, 246, .55), 0 8px 22px rgba(214, 186, 92, .22);
+      color: var(--ink); font-size: 14px; font-weight: 600; line-height: 1.4; letter-spacing: .01em;
+    }
+    .addon-tip-script { font-family: var(--script); font-size: 32px; font-weight: 400; line-height: 1; letter-spacing: 0; }
+    .addon-tip-line { width: 26px; height: 1px; background: rgba(37, 32, 31, .35); }
+    .addon-tip-spark { font-size: 10px; color: #B9973A; }
+    @media (max-width: 600px) {
+      .addon-tip { flex-direction: column; justify-content: center; text-align: center; width: 100%; border-radius: 22px; padding: 16px 20px 18px; gap: 8px; }
+      .addon-tip-spark { display: none; }
+    }
     .addons { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
     .addons .eyebrow { margin-right: 6px; }
     .chip { padding: 7px 13px; border-radius: 999px; background: var(--cream); border: 1px solid var(--line); font-size: 12px; font-weight: 600; }
@@ -572,7 +584,7 @@
         </div>
 
         <div class="menu-card">
-          <p class="addon-tip"><span class="addon-tip-icon" aria-hidden="true">✦</span><span><b>Want lashes and brows, or a little extra?</b> Book your main service below, then choose add-ons like brow wax + tint, brow lamination or bottom lashes when you book.</span></p>
+          <p class="addon-tip"><span class="addon-tip-spark" aria-hidden="true">✦</span><span class="addon-tip-script">Lashes &amp; brows?</span><span class="addon-tip-line" aria-hidden="true"></span><span class="addon-tip-text">Choose your main service, then add extras when you book.</span><span class="addon-tip-spark" aria-hidden="true">✦</span></p>
           <div class="tabs" role="tablist" aria-label="Service categories" hidden>
             <button class="tab" role="tab" id="tab-sets" aria-controls="panel-sets" aria-selected="true">Lash sets</button>
             <button class="tab" role="tab" id="tab-fills" aria-controls="panel-fills" aria-selected="false" tabindex="-1">Fills</button>
