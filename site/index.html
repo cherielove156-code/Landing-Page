@@ -225,13 +225,11 @@
     .row-book { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--ink); display: inline-flex; align-items: center; justify-content: center; text-decoration: none; font-size: 14px; transition: background-color .2s ease, color .2s ease; }
     .row-book:hover, .row:hover .row-book { background: var(--ink); color: var(--cream); }
 
-    .addons-box { margin-bottom: 28px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
-    .addons { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-    .addons-note { margin-top: 12px; font-size: 13px; color: var(--muted); }
+    .addons { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
     .addons .eyebrow { margin-right: 6px; }
     .chip { padding: 7px 13px; border-radius: 999px; background: var(--cream); border: 1px solid var(--line); font-size: 12px; font-weight: 600; }
     .chip b { font-weight: 800; }
-    .menu-foot { margin-top: 28px; display: flex; flex-wrap: wrap; justify-content: flex-end; align-items: center; gap: 16px; font-size: 13px; color: var(--muted); }
+    .menu-foot { margin-top: 28px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 13px; color: var(--muted); }
 
     /* ---------- About ---------- */
     .about { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(32px, 6vw, 96px); align-items: center; }
@@ -571,19 +569,6 @@
         </div>
 
         <div class="menu-card">
-          <div class="addons-box">
-            <div class="addons">
-              <span class="eyebrow">Add-ons</span>
-              <span class="chip">Bottom lashes <b>$10</b></span>
-              <span class="chip">Eyebrow tint <b>$10</b></span>
-              <span class="chip">Eyebrow wax <b>$15</b></span>
-              <span class="chip">Lash removal <b>$25</b></span>
-              <span class="chip">Brow wax + tint <b>$30</b></span>
-              <span class="chip">Brow lamination <b>$100</b></span>
-              <span class="chip">Lash bath <b>Free</b></span>
-            </div>
-            <p class="addons-note">Add-ons can be chosen when you book.</p>
-          </div>
           <div class="tabs" role="tablist" aria-label="Service categories" hidden>
             <button class="tab" role="tab" id="tab-sets" aria-controls="panel-sets" aria-selected="true">Lash sets</button>
             <button class="tab" role="tab" id="tab-fills" aria-controls="panel-fills" aria-selected="false" tabindex="-1">Fills</button>
@@ -767,11 +752,22 @@
             </div>
           </div>
 
+          <div class="addons">
+            <span class="eyebrow">Add-ons</span>
+            <span class="chip">Bottom lashes <b>$10</b></span>
+            <span class="chip">Eyebrow tint <b>$10</b></span>
+            <span class="chip">Eyebrow wax <b>$15</b></span>
+            <span class="chip">Lash removal <b>$25</b></span>
+            <span class="chip">Brow wax + tint <b>$30</b></span>
+            <span class="chip">Brow lamination <b>$100</b></span>
+            <span class="chip">Lash bath <b>Free</b></span>
+          </div>
           <div class="decide-strip">
             <p><b>Not sure which set is right for you?</b> Answer a few quick questions and get matched to your exact service.</p>
             <button class="btn btn-pink" type="button" data-quiz>Help me decide what to book <span class="spark" aria-hidden="true">✦</span></button>
           </div>
           <div class="menu-foot">
+            <span>Add-ons can be chosen when you book.</span>
             <a class="btn btn-dark" href="#book">Book your appointment <span class="arrow" aria-hidden="true">↗</span></a>
           </div>
         </div>
