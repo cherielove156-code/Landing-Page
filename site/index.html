@@ -439,8 +439,8 @@
     "priceRange": "$$",
     "openingHoursSpecification": [{
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday"],
-      "opens": "11:00",
+      "dayOfWeek": ["Sunday", "Monday", "Wednesday", "Thursday", "Friday"],
+      "opens": "10:00",
       "closes": "19:00"
     }]
   }
@@ -489,7 +489,7 @@
       <div class="hero-copy">
         <p class="eyebrow">Rie Artistry / Lash &amp; Brow Studio</p>
         <h1 class="display h-xl" id="hero-title">Lashes &amp; brows, done <span class="swash">beautifully</span></h1>
-        <p class="lede">Custom lash extensions, brow lamination and ombré powder brows by Cherie, master lash and brow artist and licensed esthetician. Every set is mapped to your eye shape and your everyday.</p>
+        <p class="lede">Custom lash extensions, brow lamination and ombré powder brows by Cherie, master lash and brow artist and licensed esthetician.</p>
         <div class="hero-actions">
           <a class="btn btn-dark" href="#book">Book your appointment <span class="arrow" aria-hidden="true">↗</span></a>
           <a class="btn btn-line" href="#services">View services</a>
@@ -497,7 +497,8 @@
         </div>
         <div class="hero-meta">
           <span>Licensed esthetician</span>
-          <span>Mon, Wed, Thu, Fri · 11 AM to 7 PM</span>
+          <span>Open 10 AM to 7 PM</span>
+          <span>Closed Tuesdays &amp; Saturdays</span>
           <span>After-hours VIP available</span>
         </div>
       </div>
@@ -835,9 +836,9 @@
             <p>Text <a href="sms:+19547784943">(954) 778-4943</a> for VIP bookings. VIP appointments include an added fee.</p>
           </div>
           <div class="vip-cards">
-            <div class="vip-card"><h3>After hours</h3><p>Appointments outside regular hours, 11 AM to 7 PM.</p></div>
+            <div class="vip-card"><h3>After hours</h3><p>Appointments outside regular hours, 10 AM to 7 PM.</p></div>
             <div class="vip-card"><h3>Squeeze in</h3><p>Same-day appointments when there's an opening.</p></div>
-            <div class="vip-card"><h3>Off days</h3><p>Requests for Tuesdays and weekends, by text.</p></div>
+            <div class="vip-card"><h3>Off days</h3><p>Requests for Tuesdays and Saturdays, by text.</p></div>
           </div>
         </div>
       </div>
@@ -933,9 +934,8 @@
         <div>
           <h4>Visit</h4>
           <ul>
-            <li>Mon, Wed, Thu, Fri</li>
-            <li>11 AM to 7 PM</li>
-            <li>Closed Tue, Sat &amp; Sun</li>
+            <li>Open 10 AM to 7 PM</li>
+            <li>Closed Tuesdays &amp; Saturdays</li>
             <li>After hours by VIP request</li>
           </ul>
         </div>
@@ -1108,7 +1108,7 @@
           O('hybrid', 'Soft, wispy and full', 'Fluffy with texture. Our most popular look'),
           O('mega', 'Bold and dramatic', 'Dark, dense and full')
         ] });
-        var t = [O('regular', 'During regular hours', 'Mon, Wed, Thu or Fri, 11 AM to 7 PM')];
+        var t = [O('regular', 'During regular hours', '10 AM to 7 PM, any day but Tuesday or Saturday')];
         if (a.now !== 'fill' && a.now !== 'removal') t.push(O('busy', 'I\'m busy: done in 60 minutes or less', 'Busy Babe express sets'));
         t.push(O('late', 'After 7 PM', 'VIP late-night appointments'));
         q.push({ key: 'time', q: 'When works best for you?', opts: t });
@@ -1129,7 +1129,7 @@
           O('touchup', 'I need my ombré touch-up', 'After my first ombré session')
         ] });
         if (a.brow === undefined || a.brow === 'wax' || a.brow === 'waxtint' || a.brow === 'lami') q.push({ key: 'time', q: 'When works best for you?', opts: [
-          O('regular', 'During regular hours', 'Mon, Wed, Thu or Fri, 11 AM to 7 PM'),
+          O('regular', 'During regular hours', '10 AM to 7 PM, any day but Tuesday or Saturday'),
           O('late', 'After 7 PM', 'VIP late-night appointments')
         ] });
       }
