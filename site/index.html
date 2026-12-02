@@ -307,12 +307,7 @@
     .train-side p { font-size: 14px; color: var(--ink-soft); }
     .bp-head { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
     .bp-head > div { display: flex; flex-direction: column; gap: 14px; }
-    .bp-art { flex: none; width: clamp(92px, 13vw, 180px); height: auto; overflow: visible; }
-    .bp-bag { animation: bp-float 3.4s ease-in-out infinite; }
-    .bp-spark { transform-box: fill-box; transform-origin: center; animation: bp-twinkle 2.6s ease-in-out infinite; }
-    .bp-spark-2 { animation-delay: 1.3s; }
-    @keyframes bp-float { 50% { transform: translateY(-3px); } }
-    @keyframes bp-twinkle { 50% { transform: scale(.55); opacity: .5; } }
+    .bp-art { flex: none; width: clamp(112px, 14vw, 190px); height: auto; }
 
     /* ---------- Booking ---------- */
     .booking-frame { background: var(--cream); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; min-height: 720px; }
@@ -444,7 +439,6 @@
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       .quiz[open] { animation: none; }
-      .bp-bag, .bp-spark { animation: none; }
       .quiz-progress span { transition: none; }
       .marquee-track { animation: none; }
       .tile img, .btn .arrow { transition: none; }
@@ -901,22 +895,7 @@
                 <p class="eyebrow">Group mentorship</p>
                 <h3 class="display h-md">The Beauty Business Blueprint</h3>
               </div>
-              <svg class="bp-art" viewBox="0 0 150 186" role="img" aria-label="Fingerprint with a bag of money in the center">
-              <circle cx="75" cy="93" r="58" fill="#FBF8F6" opacity=".55"/>
-              <path d="M91.0 59.2A32 39.0 0 1 1 47.3 112.5M43.1 96.4A32 39.0 0 0 1 83.3 55.3M68.2 46.1A39 47.6 0 0 1 94.5 134.2M81.8 139.9A39 47.6 0 0 1 38.4 76.7M43.1 65.7A39 47.6 0 0 1 61.7 48.3M52.0 44.4A46 56.1 0 0 1 120.3 83.3M120.3 102.7A46 56.1 0 0 1 45.4 136.0M35.2 121.1A46 56.1 0 0 1 48.6 47.0M29.1 60.7A53 64.7 0 0 1 115.6 51.4M123.0 65.7A53 64.7 0 0 1 65.8 156.7M48.5 149.0A53 64.7 0 0 1 22.8 81.8M17.0 74.1A60 73.2 0 0 1 69.8 20.1M85.4 20.9A60 73.2 0 0 1 131.4 118.0M121.0 140.1A60 73.2 0 0 1 54.5 161.8M17.0 52.1A67 81.7 0 0 1 133.0 52.1M32.6 19.0A74 90.3 0 0 1 112.0 14.8" fill="none" stroke="#25201F" stroke-width="2.4" stroke-linecap="round"/>
-              <g transform="translate(75 99)"><g class="bp-bag">
-                <ellipse cx="0" cy="31" rx="20" ry="3.5" fill="#25201F" opacity=".14"/>
-                <path d="M-7 -19C-16 -14 -24 -1 -24 11C-24 25 -13 30 0 30C13 30 24 25 24 11C24 -1 16 -14 7 -19Z" fill="#F4E4A4" stroke="#25201F" stroke-width="2.2" stroke-linejoin="round"/>
-                <path d="M-15 0C-17 6 -17 13 -13 19" fill="none" stroke="#FBF8F6" stroke-width="2.6" stroke-linecap="round" opacity=".9"/>
-                <path d="M-10 -29Q-5 -23 0 -27Q5 -23 10 -29L6 -19H-6Z" fill="#F4E4A4" stroke="#25201F" stroke-width="2.2" stroke-linejoin="round"/>
-                <rect x="-9" y="-21.5" width="18" height="5" rx="2.5" fill="#E2A8B8" stroke="#25201F" stroke-width="2"/>
-                <text x="0" y="17" text-anchor="middle" font-family="'Bebas Neue', Impact, sans-serif" font-size="26" fill="#25201F">$</text>
-              </g></g>
-              <path class="bp-spark" d="M130 26c.8 4.5 1.5 5.2 6 6-4.5.8-5.2 1.5-6 6-.8-4.5-1.5-5.2-6-6 4.5-.8 5.2-1.5 6-6Z" fill="#25201F"/>
-              <path class="bp-spark bp-spark-2" d="M16 140c.6 3.2 1 3.6 4.2 4.2-3.2.6-3.6 1-4.2 4.2-.6-3.2-1-3.6-4.2-4.2 3.2-.6 3.6-1 4.2-4.2Z" fill="#25201F"/>
-              <circle cx="134" cy="150" r="3" fill="#F4E4A4" stroke="#25201F" stroke-width="1.4"/>
-              <circle cx="16" cy="44" r="2.4" fill="#F4E4A4" stroke="#25201F" stroke-width="1.2"/>
-            </svg>
+<img class="bp-art" src="images/blueprint-fingerprint.svg" width="220" height="280" alt="Fingerprint with the outline of a money bag and dollar sign in its ridges" loading="lazy">
             </div>
             <p>An 8-week group mentorship for beauty professionals who are good at what they do and ready to build the business around it. Join the waitlist to hear first when the next round opens.</p>
             <a class="btn btn-dark" href="https://training.rieartistry.com/waitlist">Join the waitlist <span class="arrow" aria-hidden="true">↗</span></a>
