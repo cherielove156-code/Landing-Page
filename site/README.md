@@ -21,6 +21,12 @@ Plain HTML and CSS with a little JavaScript. No build step. Open `index.html` in
 - Booking IDs come from your Acuity page. **If you change a price or add a service in Acuity, update it in `index.html` too.** Search for the service name.
 - The calendar is Acuity's standard embed (`owner=16016506`).
 
+## "Help me decide what to book" quiz
+
+The pink buttons (in the hero, under the service menu, above the booking calendar, and on the phone bar) open a short quiz. It asks 1 to 5 questions (lashes or brows, current set, look, timing, brow add-on) and matches the client to one exact service, with a "Book this" button and sometimes an "Also consider" option.
+
+The questions, matches and service list are in the `QUIZ` section of the script at the bottom of `index.html`. If you change a price or add a service, update the `S` list there too.
+
 ## Things to update by hand
 
 - **Prices and services:** the `SERVICES` section of `index.html`.
