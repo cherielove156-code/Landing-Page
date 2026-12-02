@@ -17,7 +17,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@400;600;700;800&family=Pinyon+Script&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Bebas+Neue&family=Open+Sans:wght@400;600;700;800&family=Pinyon+Script&display=swap">
 
   <script>document.documentElement.classList.add('js');</script>
 
@@ -305,9 +305,8 @@
     .train-side .eyebrow { color: var(--ink-soft); }
     .train-side .h-md { line-height: .95; }
     .train-side p { font-size: 14px; color: var(--ink-soft); }
-    .bp-head { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
-    .bp-head > div { display: flex; flex-direction: column; gap: 14px; }
-    .bp-art { flex: none; width: clamp(112px, 14vw, 190px); height: auto; }
+    .bp-plan { width: 100%; margin: 4px 0; border-radius: 12px; overflow: hidden; box-shadow: 0 14px 34px rgba(22, 60, 114, .28), 0 0 0 1px rgba(22, 60, 114, .25); }
+    .bp-plan-svg { display: block; width: 100%; height: auto; }
 
     /* ---------- Booking ---------- */
     .booking-frame { background: var(--cream); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; min-height: 720px; }
@@ -890,13 +889,117 @@
             <a class="btn btn-light" href="https://app.acuityscheduling.com/schedule.php?owner=16016506&amp;appointmentType=8625458" data-appt="8625458" target="_blank" rel="noopener">Book your training <span class="arrow" aria-hidden="true">↗</span></a>
           </div>
           <div class="train-side">
-            <div class="bp-head">
-              <div>
-                <p class="eyebrow">Group mentorship</p>
-                <h3 class="display h-md">The Beauty Business Blueprint</h3>
-              </div>
-<img class="bp-art" src="images/blueprint-fingerprint.svg" width="220" height="280" alt="Fingerprint with the outline of a money bag and dollar sign in its ridges" loading="lazy">
-            </div>
+            <p class="eyebrow">Group mentorship</p>
+            <h3 class="display h-md">The Beauty Business Blueprint</h3>
+            <figure class="bp-plan">
+              <svg class="bp-plan-svg" viewBox="0 0 480 300" role="img" aria-labelledby="bp-plan-title">
+                <title id="bp-plan-title">Blueprint drawing of a beauty artist scaling her business, from one lash bed to a booked-out studio to her own storefront, with revenue rising</title>
+                <defs>
+                  <radialGradient id="bpGlow" cx="45%" cy="40%" r="75%"><stop offset="0" stop-color="#2B64AE"/><stop offset=".65" stop-color="#1F4F92"/><stop offset="1" stop-color="#163C72"/></radialGradient>
+                  <pattern id="bpMinor" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#DCE9FF" stroke-opacity=".09" stroke-width=".5"/></pattern>
+                  <pattern id="bpMajor" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#DCE9FF" stroke-opacity=".18" stroke-width=".7"/></pattern>
+                  <pattern id="bpHatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V6" stroke="#EAF2FF" stroke-opacity=".35" stroke-width=".7"/></pattern>
+                  <marker id="bpArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#EAF2FF"/></marker>
+                  <marker id="bpTick" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M2 8L8 2" stroke="#EAF2FF" stroke-width="1.4"/></marker>
+                </defs>
+
+                <rect width="480" height="300" fill="url(#bpGlow)"/>
+                <rect width="480" height="300" fill="url(#bpMinor)"/>
+                <rect width="480" height="300" fill="url(#bpMajor)"/>
+                <rect x="8" y="8" width="464" height="284" fill="none" stroke="#EAF2FF" stroke-opacity=".7" stroke-width="1"/>
+                <rect x="11.5" y="11.5" width="457" height="277" fill="none" stroke="#EAF2FF" stroke-opacity=".35" stroke-width=".5"/>
+
+                <g fill="none" stroke="#EAF2FF" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" font-family="'Architects Daughter', 'Bradley Hand', 'Comic Sans MS', cursive">
+                  <!-- Sheet title + north arrow -->
+                  <circle cx="36" cy="38" r="11"/><path d="M36 26V50M36 27L32 38H40Z" stroke-width=".9"/><text x="33.5" y="23" fill="#EAF2FF" stroke="none" font-size="7">N</text>
+                  <text x="54" y="35" fill="#EAF2FF" stroke="none" font-size="11" letter-spacing=".6">A-01 · SCALING PLAN</text>
+                  <text x="54" y="47" fill="#EAF2FF" fill-opacity=".75" stroke="none" font-size="7.5" letter-spacing=".4">ELEVATION · FROM CHAIR TO CEO</text>
+
+                  <!-- Ground line -->
+                  <path d="M24 250H336" stroke-width="1.4"/>
+                  <path d="M24 250l-6 6M36 250l-6 6M48 250l-6 6M60 250l-6 6M72 250l-6 6M84 250l-6 6M96 250l-6 6M108 250l-6 6M120 250l-6 6M132 250l-6 6M144 250l-6 6M156 250l-6 6M168 250l-6 6M180 250l-6 6M192 250l-6 6M204 250l-6 6M216 250l-6 6M228 250l-6 6M240 250l-6 6M252 250l-6 6M264 250l-6 6M276 250l-6 6M288 250l-6 6M300 250l-6 6M312 250l-6 6M324 250l-6 6M336 250l-6 6" stroke-width=".5" stroke-opacity=".6"/>
+
+                  <!-- Three rising platforms -->
+                  <rect x="30" y="215" width="100" height="35" fill="url(#bpHatch)"/>
+                  <rect x="130" y="175" width="100" height="75" fill="url(#bpHatch)"/>
+                  <rect x="230" y="125" width="100" height="125" fill="url(#bpHatch)"/>
+
+                  <!-- PHASE 01: one bed, one artist -->
+                  <path d="M44 214V184M44 214l-6 0M44 214l6 0" stroke-width=".9"/>
+                  <circle cx="44" cy="177" r="7"/><circle cx="44" cy="177" r="4" stroke-width=".6" stroke-opacity=".6"/>
+                  <rect x="58" y="196" width="46" height="6" rx="2"/><ellipse cx="62" cy="193.5" rx="6" ry="2.6"/>
+                  <path d="M63 202V215M99 202V215"/>
+                  <circle cx="116" cy="183" r="4.3"/><circle cx="119.5" cy="178.8" r="2"/>
+                  <path d="M112 188H120L123 204H109Z"/><path d="M113 204V215M119 204V215"/><path d="M112 191L104 197"/>
+                  <text x="80" y="245" fill="#EAF2FF" stroke="none" font-size="7" text-anchor="middle">1 BED · 1 ARTIST</text>
+
+                  <!-- PHASE 02: booked out -->
+                  <rect x="140" y="157" width="40" height="5.5" rx="2"/><ellipse cx="144" cy="154.6" rx="5" ry="2.4"/>
+                  <path d="M144 162.5V175M176 162.5V175"/>
+                  <circle cx="190" cy="145" r="4.3"/><circle cx="193.5" cy="140.8" r="2"/>
+                  <path d="M186 150H194L197 166H183Z"/><path d="M187 166V175M193 166V175"/><path d="M186 153L179 158"/>
+                  <rect x="200" y="129" width="25" height="22"/><path d="M200 135H225M206.25 135V151M212.5 135V151M218.75 135V151M200 140.3H225M200 145.6H225" stroke-width=".6"/>
+                  <path d="M201.5 136.5l3.5 2.6m0-2.6l-3.5 2.6M207.8 136.5l3.5 2.6m0-2.6l-3.5 2.6M214 136.5l3.5 2.6m0-2.6l-3.5 2.6M220.2 136.5l3.5 2.6m0-2.6l-3.5 2.6M201.5 141.8l3.5 2.6m0-2.6l-3.5 2.6M207.8 141.8l3.5 2.6m0-2.6l-3.5 2.6M214 141.8l3.5 2.6m0-2.6l-3.5 2.6M220.2 141.8l3.5 2.6m0-2.6l-3.5 2.6M201.5 147.1l3.5 2.6m0-2.6l-3.5 2.6M207.8 147.1l3.5 2.6m0-2.6l-3.5 2.6M214 147.1l3.5 2.6m0-2.6l-3.5 2.6" stroke-width=".55"/>
+                  <text x="180" y="232" fill="#EAF2FF" stroke="none" font-size="7" text-anchor="middle">FULLY BOOKED</text>
+                  <text x="180" y="242" fill="#EAF2FF" fill-opacity=".75" stroke="none" font-size="6" text-anchor="middle">WAITLIST · VIP</text>
+
+                  <!-- PHASE 03: storefront, team, academy -->
+                  <rect x="240" y="66" width="82" height="59"/>
+                  <rect x="244" y="70" width="74" height="11"/>
+                  <text x="281" y="78.3" fill="#EAF2FF" stroke="none" font-size="7" text-anchor="middle" letter-spacing="1.2">RIE ARTISTRY</text>
+                  <path d="M240 84H322M240 84q5.1 6 10.25 0q5.1 6 10.25 0q5.1 6 10.25 0q5.1 6 10.25 0q5.1 6 10.25 0q5.1 6 10.25 0q5.1 6 10.25 0q5.1 6 10.25 0" stroke-width=".9"/>
+                  <rect x="273" y="98" width="16" height="27"/><circle cx="285.5" cy="112" r=".9" fill="#EAF2FF"/>
+                  <rect x="246" y="96" width="21" height="20"/><path d="M256.5 96V116M246 106H267" stroke-width=".6"/>
+                  <rect x="295" y="96" width="21" height="20"/><path d="M305.5 96V116M295 106H316" stroke-width=".6"/>
+                  <circle cx="252" cy="104" r="2.3" stroke-width=".8"/><path d="M249.5 115V109.5Q252 107 254.5 109.5V115" stroke-width=".8"/>
+                  <circle cx="261" cy="104" r="2.3" stroke-width=".8"/><path d="M258.5 115V109.5Q261 107 263.5 109.5V115" stroke-width=".8"/>
+                  <circle cx="301" cy="104" r="2.3" stroke-width=".8"/><path d="M298.5 115V109.5Q301 107 303.5 109.5V115" stroke-width=".8"/>
+                  <circle cx="310" cy="104" r="2.3" stroke-width=".8"/><path d="M307.5 115V109.5Q310 107 312.5 109.5V115" stroke-width=".8"/>
+                  <text x="244" y="205" fill="#EAF2FF" stroke="none" font-size="7">+ TEAM OF ARTISTS</text>
+                  <text x="244" y="216" fill="#EAF2FF" stroke="none" font-size="7">+ ACADEMY</text>
+                  <text x="244" y="227" fill="#EAF2FF" stroke="none" font-size="7">+ PRODUCT LINE</text>
+
+                  <!-- Revenue line rising through each phase -->
+                  <path d="M36 238C70 236 100 214 130 206S200 168 230 160S322 132 334 102S372 70 392 52" stroke-width="1.5" stroke-dasharray="5 3.5" marker-end="url(#bpArrow)"/>
+                  <circle cx="130" cy="206" r="7" fill="#1F4F92"/><text x="130" y="209" fill="#EAF2FF" stroke="none" font-size="8" text-anchor="middle">$</text>
+                  <circle cx="230" cy="160" r="8.5" fill="#1F4F92"/><text x="230" y="163" fill="#EAF2FF" stroke="none" font-size="7.5" text-anchor="middle">$$</text>
+                  <circle cx="334" cy="102" r="10" fill="#1F4F92"/><text x="334" y="105" fill="#EAF2FF" stroke="none" font-size="7" text-anchor="middle">$$$</text>
+                  <text x="360" y="48" fill="#EAF2FF" stroke="none" font-size="8" transform="rotate(-38 360 48)">REVENUE</text>
+
+                  <!-- Growth dimension -->
+                  <path d="M352 250V64" stroke-width=".8" marker-start="url(#bpArrow)" marker-end="url(#bpArrow)"/>
+                  <path d="M346 250H358M346 64H358" stroke-width=".8"/>
+                  <text x="362" y="160" fill="#EAF2FF" stroke="none" font-size="7.5" transform="rotate(-90 362 160)" text-anchor="middle">GROWTH ×10</text>
+
+                  <!-- Money bag -->
+                  <g transform="translate(415 120)">
+                    <path d="M-6 -16C-14 -12 -21 -1 -21 9C-21 21 -11 25 0 25C11 25 21 21 21 9C21 -1 14 -12 6 -16Z"/>
+                    <path d="M-9 -24Q-4.5 -19 0 -22.5Q4.5 -19 9 -24L5 -16H-5Z"/>
+                    <path d="M-8 -16.5H8" stroke-width="1.6"/>
+                    <text x="0" y="14" fill="#EAF2FF" stroke="none" font-size="17" text-anchor="middle">$</text>
+                    <text x="0" y="40" fill="#EAF2FF" stroke="none" font-size="7.5" text-anchor="middle">PROFIT</text>
+                  </g>
+
+                  <!-- Phase dimension line -->
+                  <path d="M30 266H330" stroke-width=".8" marker-start="url(#bpTick)" marker-end="url(#bpTick)"/>
+                  <path d="M130 262V270M230 262V270M30 262V270M330 262V270" stroke-width=".8"/>
+                  <text x="80" y="279" fill="#EAF2FF" stroke="none" font-size="7" text-anchor="middle">PHASE 01 · SOLO ARTIST</text>
+                  <text x="180" y="279" fill="#EAF2FF" stroke="none" font-size="7" text-anchor="middle">PHASE 02 · BOOKED OUT</text>
+                  <text x="280" y="279" fill="#EAF2FF" stroke="none" font-size="7" text-anchor="middle">PHASE 03 · CEO</text>
+
+                  <!-- Title block -->
+                  <rect x="374" y="196" width="88" height="86" fill="#1C4785" fill-opacity=".55"/>
+                  <path d="M374 222H462M374 238H462M374 260H462M425 238V282" stroke-width=".6"/>
+                  <text x="379" y="206" fill="#EAF2FF" stroke="none" font-size="7.5">THE BEAUTY</text>
+                  <text x="379" y="217" fill="#EAF2FF" stroke="none" font-size="7.5">BUSINESS BLUEPRINT</text>
+                  <text x="379" y="233" fill="#EAF2FF" fill-opacity=".8" stroke="none" font-size="6">8-WEEK MENTORSHIP</text>
+                  <text x="379" y="245" fill="#EAF2FF" fill-opacity=".7" stroke="none" font-size="5">SHEET</text><text x="429" y="245" fill="#EAF2FF" fill-opacity=".7" stroke="none" font-size="5">SCALE</text>
+                  <text x="379" y="255" fill="#EAF2FF" stroke="none" font-size="7.5">A-01</text><text x="429" y="255" fill="#EAF2FF" stroke="none" font-size="7.5">1:∞</text>
+                  <text x="379" y="267" fill="#EAF2FF" fill-opacity=".7" stroke="none" font-size="5">DRAWN BY</text><text x="429" y="267" fill="#EAF2FF" fill-opacity=".7" stroke="none" font-size="5">BUILT FOR</text>
+                  <text x="379" y="277" fill="#EAF2FF" stroke="none" font-size="6.2">RIE ARTISTRY</text><text x="429" y="277" fill="#EAF2FF" stroke="none" font-size="7.5">YOU</text>
+                </g>
+              </svg>
+            </figure>
             <p>An 8-week group mentorship for beauty professionals who are good at what they do and ready to build the business around it. Join the waitlist to hear first when the next round opens.</p>
             <a class="btn btn-dark" href="https://training.rieartistry.com/waitlist">Join the waitlist <span class="arrow" aria-hidden="true">↗</span></a>
           </div>
