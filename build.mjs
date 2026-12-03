@@ -24,12 +24,12 @@ const page = `<!doctype html>
   <meta name="format-detection" content="telephone=no">
   <meta name="theme-color" content="#FBF7F1">
 
-  <title>You’re Good at What You Do. Now Let’s Build the Business Around It. | Rie Artistry</title>
-  <meta name="description" content="You’re good at what you do. Now let’s build the business around it. A free live training with Cherie Bowen of Rie Artistry, Sunday, January 10, 2027 at 7 PM Eastern.">
+  <title>From behind the chair to the CEO seat | Rie Artistry</title>
+  <meta name="description" content="From behind the chair to the CEO seat. A free live training with Cherie Bowen of Rie Artistry, Sunday, January 10, 2027 at 7 PM Eastern.">
 
   <!-- Link preview when the page is shared in Instagram DMs and other apps. -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="You’re good at what you do. Now let’s build the business around it.">
+  <meta property="og:title" content="From behind the chair to the CEO seat">
   <meta property="og:description" content="Sunday, January 10, 2027 at 7 PM Eastern. Hosted by Cherie Bowen of Rie Artistry.">
   <!-- REPLACE: SHARE IMAGE URL (1200 x 630 works best), then uncomment. -->
   <!-- <meta property="og:image" content="https://YOUR-IMAGE-URL.jpg"> -->

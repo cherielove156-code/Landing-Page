@@ -19,7 +19,7 @@ Search `highlevel-paste-ready.html` for `REPLACE:`. Then run `node build.mjs` so
 
 | Placeholder | Where | Notes |
 |---|---|---|
-| Webinar title (done) | Hero `<h1>`, `<title>` in `build.mjs` | Confirmed: "You’re good at what you do. Now let’s build the business around it." In HighLevel, use it as the page title in the page SEO settings too. |
+| Webinar title (done) | Hero `<h1>`, `<title>` in `build.mjs` | Confirmed: "From behind the chair to the CEO seat" In HighLevel, use it as the page title in the page SEO settings too. |
 | Legal pages (done) | Links under the form and in the footer | Point to https://training.rieartistry.com/privacy-policy and https://training.rieartistry.com/terms. |
 | Landing page (done) | Live at https://training.rieartistry.com/free-training-page | Both legal pages link back to it. |
 | Photos and testimonials (done) | All six `<img src>` values | Point to your HighLevel Media Storage copies of the files in `images/`. |
