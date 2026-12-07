@@ -25,10 +25,18 @@ Instagram bio.
 - VIP appointments (after 6 PM or before 10 AM): $30 extra.
 - If you currently have nails on, book a soak-off as an add-on.
 
+## Brand assets (received)
+- brand-assets/logo-current.jpg — circular logo: "The" / "Goddess" in a bold
+  condensed sans (Oswald/Anton style), "Nail" in a thin high-contrast italic
+  serif (Didot/Bodoni style), white over a darkened photo of her.
+- brand-assets/photo-current.jpg — full-length night photo, all-black outfit.
+- Feel from assets: black, charcoal, white, warm taupe accent; moody, chic.
+
 ## Still needed
 - [ ] Inspiration photos (fonts/format reference only — no policies copied)
 - [ ] Her Acuity plan / whether "Custom CSS" is available
 - [ ] Her Acuity scheduling link
-- [ ] Logo / headshot / nail photos (optional)
+- [x] Logo + photo (screenshots; original full-res files would be better)
+- [ ] Nail work photos (optional)
 - [ ] Brand colors (optional — otherwise pulled from inspiration)
 - [ ] Optional: tagline, location/service area, Instagram handle, services list
