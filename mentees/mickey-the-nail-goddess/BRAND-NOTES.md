@@ -13,6 +13,11 @@ Instagram bio.
 - Name: Micayla "Mickey" Strowbridge
 - Business: The Nail Goddess
 - Experience: 9 years, fully licensed nail specialist
+- Instagram: @thenailgoddesss_ (display name "Mickeey | Licensed Full Specialist✨")
+- Phone: 561-562-9637
+- Location (from her IG posts): Miami, Florida — confirm what city to show
+- Services seen on her IG: acrylic full sets, structured gel manicures, gel
+  manicures, acrylic soak-offs, nail art / seasonal designs, before & afters
 
 ## Policies (as provided)
 - Cancellations/rescheduling must be made at least 24 hours before the
@@ -43,11 +48,11 @@ White, black, silver, gray. Do NOT use the cream/brown or teal from the inspo.
 - Feel from assets: black, charcoal, white, warm taupe accent; moody, chic.
 
 ## Still needed
-- [ ] Inspiration photos (fonts/format reference only — no policies copied)
+- [x] Inspiration photos (all received)
 - [ ] Her Acuity plan / whether "Custom CSS" is available
 - [ ] Her Acuity scheduling link
 - [x] Logo + photo (screenshots; original full-res files would be better)
-- [ ] Nail work photos (optional)
+- [ ] Nail work photos — IG page saves arrived without images; need them attached directly
 - [x] Brand colors: white, black, silver, gray (see palette)
 - [ ] Optional: tagline, location/service area, Instagram handle, services list
 
