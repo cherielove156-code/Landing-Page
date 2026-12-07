@@ -25,6 +25,16 @@ Instagram bio.
 - VIP appointments (after 6 PM or before 10 AM): $30 extra.
 - If you currently have nails on, book a soak-off as an add-on.
 
+## Colors (chosen by Mickey)
+White, black, silver, gray. Do NOT use the cream/brown or teal from the inspo.
+- Black      #0B0B0B  (headlines, solid cards)
+- Charcoal   #2B2B2B  (secondary dark)
+- Gray       #8A8A8A  (body accents, dividers)
+- Light gray #EDEDED  (section backgrounds)
+- White      #FFFFFF
+- Silver     #C0C0C0 with metallic gradient #E8E8E8 → #A9A9A9 → #D9D9D9 (accents,
+  borders, script word highlights)
+
 ## Brand assets (received)
 - brand-assets/logo-current.jpg — circular logo: "The" / "Goddess" in a bold
   condensed sans (Oswald/Anton style), "Nail" in a thin high-contrast italic
@@ -38,7 +48,7 @@ Instagram bio.
 - [ ] Her Acuity scheduling link
 - [x] Logo + photo (screenshots; original full-res files would be better)
 - [ ] Nail work photos (optional)
-- [ ] Brand colors (optional — otherwise pulled from inspiration)
+- [x] Brand colors: white, black, silver, gray (see palette)
 - [ ] Optional: tagline, location/service area, Instagram handle, services list
 
 ## Inspiration takeaways (fonts & formats ONLY — no names, policies or prices copied)
