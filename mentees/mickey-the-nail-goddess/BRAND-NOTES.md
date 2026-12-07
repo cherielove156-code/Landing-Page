@@ -40,3 +40,17 @@ Instagram bio.
 - [ ] Nail work photos (optional)
 - [ ] Brand colors (optional — otherwise pulled from inspiration)
 - [ ] Optional: tagline, location/service area, Instagram handle, services list
+
+## Inspiration takeaways (fonts & formats ONLY — no names, policies or prices copied)
+- 01–03 Cream set: big high-contrast serif caps paired with a flowing script
+  word ("IMPORTANT *Information*", "Booking *Rules*"); policy cards in a 3-col
+  grid with line icons, mix of solid dark cards and outlined cards; centered
+  title in the middle; "By booking, you agree to all policy" footer line; dark
+  pill/bar for the Instagram handle.
+- 04–05 Newspaper set: masthead layout, heavy condensed sans headlines (very
+  close to Mickey's logo font), boxed column grid, rules/dividers, "Book Today"
+  side tabs, "Meet Your Nail Tech" photo + bio block, business hours / contact /
+  location / social boxes, pill checklist "Before your appointment", FAQ list.
+- 06–07 Teal set: layered photo header with cut-out of the tech, torn-paper
+  edge, section cards (Location / Contact / VIP) with icon badges, "Please read
+  all the info below" banner, closing "Thank You" panel with logo.
