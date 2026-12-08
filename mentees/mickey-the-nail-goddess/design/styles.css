@@ -16,7 +16,7 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html, body { background: #777; }
+html, body { background: #F5F5F5; }
 body { font-family: var(--body); color: var(--black); -webkit-font-smoothing: antialiased; }
 
 .canvas { width: 1080px; margin: 0 auto; background: var(--paper); position: relative; overflow: hidden; }
