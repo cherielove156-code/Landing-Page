@@ -7,7 +7,8 @@ Use the **.jpg** versions to upload. They're smaller and load faster on phones. 
 
 | File | What it's for |
 |---|---|
-| **`acuity-full-page.jpg`** | **The one to upload:** welcome + booking policies joined into one long image, ending with "Book Below". If Acuity rejects it as too large, use `acuity-full-page-small.jpg` |
+| **`Nail-Goddess-Acuity-Page.jpg`** | **The one to upload (about 1 MB, under Acuity's 1.5 MB limit):** welcome + policies in one image. `acuity-full-page.jpg` is a larger original. |
+| `acuity-full-page.jpg` | Larger original: welcome + booking policies joined into one long image, ending with "Book Below". If Acuity rejects it as too large, use `acuity-full-page-small.jpg` |
 | `header-banner.jpg` | Top banner/logo image on her Acuity scheduling page |
 | `welcome.jpg` | "Meet your nail tech", her work, hours and contact. Goes at the top of her page instructions/description |
 | `policies.jpg` | Booking policies with icon cards. Goes under the welcome graphic |
@@ -22,7 +23,7 @@ Menu names can differ by plan and update. Look for these areas in her Acuity acc
    - Background: **#FFFFFF** (white) or **#F5F5F5** (soft gray)
    - Secondary / lines: **#8A8A8A** (gray)
    - Highlight: **#C0C0C0** (silver)
-3. **Scheduling page instructions / description:** if the editor lets you insert images, add `acuity-full-page.jpg` (or `welcome.jpg` and `policies.jpg` separately). Below them, paste the text in the next section. Clients who zoom or use screen readers can still read it, and it keeps the policies on the page if the editor doesn't allow images.
+3. **Scheduling page instructions / description:** if the editor lets you insert images, add `Nail-Goddess-Acuity-Page.jpg` (or `welcome.jpg` and `policies.jpg` separately). Below them, paste the text in the next section. Clients who zoom or use screen readers can still read it, and it keeps the policies on the page if the editor doesn't allow images.
 4. **Confirmation page / email (optional):** add `thank-you.jpg`.
 5. Put her Acuity scheduling link in her Instagram bio.
 
