@@ -15,7 +15,8 @@ Instagram bio.
 - Experience: 9 years, fully licensed nail specialist
 - Instagram: @thenailgoddesss_ (display name "Mickeey | Licensed Full Specialist✨")
 - Phone: 561-562-9637
-- Location (from her IG posts): Miami, Florida — confirm what city to show
+- Location: Boca Raton, FL
+- Hours: Nails Tue–Fri 10am–6pm; Brows Sat & Mon 9am–5pm
 - Services seen on her IG: acrylic full sets, structured gel manicures, gel
   manicures, acrylic soak-offs, nail art / seasonal designs, before & afters
 
@@ -52,9 +53,15 @@ White, black, silver, gray. Do NOT use the cream/brown or teal from the inspo.
 - [ ] Her Acuity plan / whether "Custom CSS" is available
 - [ ] Her Acuity scheduling link
 - [x] Logo + photo (screenshots; original full-res files would be better)
-- [ ] Nail work photos — IG page saves arrived without images; need them attached directly
+- [x] Nail work photos (brand-assets/work/)
 - [x] Brand colors: white, black, silver, gray (see palette)
-- [ ] Optional: tagline, location/service area, Instagram handle, services list
+- [x] Location, hours, Instagram, phone
+- [x] Bio drafted (in welcome graphic) — awaiting Mickey's approval
+
+## Deliverables
+- exports/ — header-banner, welcome, policies, thank-you (PNG + JPG)
+- design/ — editable HTML sources + render.mjs
+- ACUITY-SETUP.md — upload steps, colors, paste-ready text
 
 ## Inspiration takeaways (fonts & formats ONLY — no names, policies or prices copied)
 - 01–03 Cream set: big high-contrast serif caps paired with a flowing script

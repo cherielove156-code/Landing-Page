@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Nail Goddess — Booking Policies</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .canvas { padding: 60px 64px 56px; }
+  .top { display: flex; justify-content: space-between; align-items: center; }
+  .mini-logo { font-size: 46px; }
+  .mini-logo .nail { font-size: 38px; margin: -8px 0 -6px 64px; color: var(--gray); }
+  .tag { font-family: var(--head); font-weight: 500; font-size: 22px; letter-spacing: 5px; text-transform: uppercase; border: 2px solid var(--black); padding: 10px 18px; }
+
+  .title { text-align: center; margin: 44px 0 10px; line-height: .9; }
+  .title .bold { font-family: var(--head); font-weight: 700; font-size: 150px; text-transform: uppercase; letter-spacing: 2px; display: block; }
+  .title .script { font-family: var(--accent); font-style: italic; font-size: 132px; color: var(--gray); display: block; margin-top: -26px; }
+  .sub { text-align: center; font-family: var(--head); font-weight: 400; font-size: 28px; letter-spacing: 7px; text-transform: uppercase; color: var(--charcoal); margin: 18px 0 44px; }
+
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+  .card { border-radius: 26px; padding: 40px 34px 38px; text-align: center; min-height: 330px; display: flex; flex-direction: column; align-items: center; }
+  .card.solid { background: var(--black); color: var(--white); }
+  .card.outline { background: var(--white); border: 3px solid var(--black); }
+  .icon { width: 86px; height: 86px; border-radius: 50%; display: grid; place-items: center; margin-bottom: 18px; }
+  .solid .icon { background: var(--silver-shine); }
+  .outline .icon { background: var(--black); }
+  .icon svg { width: 46px; height: 46px; }
+  .card h3 { font-family: var(--head); font-weight: 600; font-size: 40px; letter-spacing: 3px; text-transform: uppercase; line-height: 1.05; }
+  .card p { font-size: 23px; line-height: 1.5; margin-top: 14px; }
+  .solid p { color: #E4E4E4; }
+  .outline p { color: var(--charcoal); }
+  .card b { font-weight: 700; }
+  .solid b { color: var(--white); }
+
+  .agree { margin-top: 48px; text-align: center; }
+  .agree p { font-family: var(--accent); font-style: italic; font-size: 38px; margin-top: 26px; }
+  .agree .caps { font-family: var(--head); font-weight: 500; font-size: 24px; letter-spacing: 6px; text-transform: uppercase; color: var(--gray); margin-top: 10px; }
+</style>
+</head>
+<body>
+<div class="canvas" id="graphic">
+  <div class="top">
+    <div class="logo mini-logo"><span class="the">The</span><span class="nail">Nail</span><span class="goddess">Goddess</span></div>
+    <div class="tag">Please read before booking</div>
+  </div>
+
+  <div class="title"><span class="bold">Booking</span><span class="script">Policies</span></div>
+  <div class="sub">Important info for your appointment</div>
+
+  <div class="grid">
+    <div class="card solid">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B0B0B" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9.5 13.5l5 5M14.5 13.5l-5 5"/></svg></div>
+      <h3>Cancellations &amp; Rescheduling</h3>
+      <p>Please cancel or reschedule at least <b>24 hours</b> before your appointment. Same-day changes are subject to a fee of <b>50%</b> of the services booked.</p>
+    </div>
+    <div class="card outline">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg></div>
+      <h3>New Client Deposit</h3>
+      <p>A <b>$30 deposit per service</b> is due at the time of booking for all new clients.</p>
+    </div>
+    <div class="card outline">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 8.5l7 7M15.5 8.5l-7 7"/></svg></div>
+      <h3>No Call / No Show</h3>
+      <p>No call, no-show appointments will be charged the <b>full cost</b> of the scheduled services, sent via invoice.</p>
+    </div>
+    <div class="card solid">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B0B0B" stroke-width="1.6" stroke-linejoin="round"><path d="M3 8l4.5 4L12 5l4.5 7L21 8l-2 10H5L3 8z"/><path d="M5 21h14"/></svg></div>
+      <h3>VIP Appointments</h3>
+      <p>Appointments <b>before 10 AM</b> or <b>after 6 PM</b> are an additional <b>$30</b>.</p>
+    </div>
+    <div class="card solid">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#0B0B0B" stroke-width="1.6" stroke-linecap="round"><circle cx="9" cy="8" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.3"/><path d="M15.5 14.2A4.5 4.5 0 0 1 21 18.5"/><path d="M3 3l18 18"/></svg></div>
+      <h3>No Extra Guests</h3>
+      <p>To keep the space calm and focused, <b>no extra guests</b> are allowed. Please come alone.</p>
+    </div>
+    <div class="card outline">
+      <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linejoin="round"><path d="M10 2h4v4h-4z"/><path d="M8 6h8v3l1.5 2v9a2 2 0 0 1-2 2h-7a2 2 0 0 1-2-2v-9L8 9z"/><path d="M9 14h6"/></svg></div>
+      <h3>Current Nails On?</h3>
+      <p>If you currently have nails on, please book a <b>soak-off</b> as an add-on to your service.</p>
+    </div>
+  </div>
+
+  <div class="agree">
+    <div class="rule silver"></div>
+    <p>By booking, you agree to all policies.</p>
+    <div class="caps">Thank you for understanding</div>
+  </div>
+</div>
+</body>
+</html>
