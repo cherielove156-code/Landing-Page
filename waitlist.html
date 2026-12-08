@@ -27,153 +27,175 @@
 -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@400;600;700;800&family=Pinyon+Script&display=swap">
 
 <style>
+  /* Rie Artistry brand: matches the main website (rieartistry.com). */
   #rie-waitlist {
-    --wl-bg: #FBF7F1;
-    --wl-bg-alt: #F4EBE1;
-    --wl-surface: #FFFDFA;
-    --wl-ink: #2A201B;
-    --wl-ink-soft: #5A4A42;
-    --wl-line: #E4D6C7;
-    --wl-accent: #AD5A6E;
-    --wl-accent-hover: #96475B;
-    --wl-accent-text: #94415A;
-    --wl-accent-soft: #FBE6EB;
-    --wl-gold: #B9946F;
-    --wl-dark: #2A201B;
-    --wl-dark-ink: #F7EEE5;
-    --wl-blush: #F5C6D2;
-    --wl-serif: "Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif;
-    --wl-sans: "Jost", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --wl-cream: #FBF8F6;
+    --wl-oat: #F6F4F0;
+    --wl-blush: #F2D1DC;
+    --wl-blush-soft: #F9E8EE;
+    --wl-rose: #E2A8B8;
+    --wl-butter: #F4E4A4;
+    --wl-ink: #0B0B0B;
+    --wl-ink-soft: #25201F;
+    --wl-muted: #5F5856;
+    --wl-line: #E7DED9;
+    --wl-display: "Bebas Neue", "Oswald", Impact, "Arial Narrow", sans-serif;
+    --wl-sans: "Open Sans", "Helvetica Neue", Arial, sans-serif;
+    --wl-script: "Pinyon Script", "Snell Roundhand", cursive;
     color-scheme: light;
     box-sizing: border-box;
     display: block;
     width: 100%;
     margin: 0;
     padding: 0;
-    background: var(--wl-bg);
+    background: var(--wl-cream);
     color: var(--wl-ink);
     font-family: var(--wl-sans);
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.65;
     text-align: left;
     -webkit-text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased;
     overflow-wrap: break-word;
+    overflow-x: clip;
   }
   #rie-waitlist *, #rie-waitlist *::before, #rie-waitlist *::after { box-sizing: border-box; }
   #rie-waitlist h1, #rie-waitlist h2, #rie-waitlist h3, #rie-waitlist p, #rie-waitlist ul, #rie-waitlist li, #rie-waitlist figure { margin: 0; padding: 0; }
   #rie-waitlist ul { list-style: none; }
   #rie-waitlist img { display: block; max-width: 100%; height: auto; border: 0; }
-  #rie-waitlist a { color: var(--wl-accent-text); text-underline-offset: 3px; }
-  #rie-waitlist a:focus-visible, #rie-waitlist summary:focus-visible { outline: 3px solid var(--wl-accent); outline-offset: 3px; border-radius: 6px; }
+  #rie-waitlist a { color: inherit; text-underline-offset: 3px; }
+  #rie-waitlist a:focus-visible, #rie-waitlist summary:focus-visible { outline: 2px solid var(--wl-ink); outline-offset: 3px; border-radius: 6px; }
 
-  #rie-waitlist .wl-wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 20px; }
-  #rie-waitlist .wl-section { padding: 72px 0; }
-  #rie-waitlist .wl-alt { background: var(--wl-bg-alt); }
-  #rie-waitlist .wl-head { max-width: 700px; margin-bottom: 36px; }
-  #rie-waitlist .wl-kicker { font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: var(--wl-accent-text); margin-bottom: 14px; }
-  #rie-waitlist .wl-h1, #rie-waitlist .wl-h2, #rie-waitlist .wl-h3 { font-family: var(--wl-serif); font-weight: 600; color: var(--wl-ink); letter-spacing: -0.01em; text-wrap: balance; }
-  #rie-waitlist .wl-h1 { font-size: clamp(40px, 10.5vw, 64px); line-height: 1.04; }
-  #rie-waitlist .wl-h2 { font-size: clamp(34px, 7.6vw, 48px); line-height: 1.1; }
-  #rie-waitlist .wl-h3 { font-size: 30px; line-height: 1.15; }
-  #rie-waitlist .wl-h1 em, #rie-waitlist .wl-h2 em { font-style: italic; font-weight: 500; color: var(--wl-accent); }
-  #rie-waitlist .wl-h1 em { display: block; }
-  #rie-waitlist .wl-lead { font-size: 18px; line-height: 1.6; color: var(--wl-ink-soft); margin-top: 16px; }
+  #rie-waitlist .wl-wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+  #rie-waitlist .wl-section { padding: 80px 0; }
+  #rie-waitlist .wl-alt { background: var(--wl-oat); }
+  #rie-waitlist .wl-head { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; max-width: 760px; margin-bottom: 40px; }
 
+  /* Type */
+  #rie-waitlist .wl-kicker { font-size: 11px; font-weight: 700; letter-spacing: 0.28em; text-transform: uppercase; color: var(--wl-muted); }
+  #rie-waitlist .wl-h1, #rie-waitlist .wl-h2 { font-family: var(--wl-display); font-weight: 400; text-transform: uppercase; line-height: 0.92; letter-spacing: 0.005em; color: var(--wl-ink); }
+  #rie-waitlist .wl-h1 { font-size: clamp(60px, 15vw, 112px); }
+  #rie-waitlist .wl-h2 { font-size: clamp(46px, 10vw, 80px); }
+  #rie-waitlist .wl-h1 em, #rie-waitlist .wl-h2 em { font-style: normal; background: linear-gradient(transparent 58%, var(--wl-butter) 58%, var(--wl-butter) 90%, transparent 90%); padding: 0 0.04em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  #rie-waitlist .wl-h1 em { display: inline; }
+  #rie-waitlist .wl-h3 { font-family: var(--wl-display); font-weight: 400; text-transform: uppercase; font-size: 42px; line-height: 0.95; color: var(--wl-ink); }
+  #rie-waitlist .wl-lead { font-size: 16px; line-height: 1.7; color: var(--wl-muted); max-width: 58ch; }
+
+  #rie-waitlist .wl-swash { position: relative; display: inline-block; font-family: var(--wl-script); font-weight: 400; text-transform: none; line-height: 1; letter-spacing: 0; z-index: 0; font-size: 0.9em; margin-left: 0.08em; }
+  #rie-waitlist .wl-swash::before { content: ""; position: absolute; z-index: -1; left: -8%; right: -10%; top: 46%; height: 46%; background: var(--wl-butter); border-radius: 60% 40% 55% 45% / 70% 60% 40% 30%; transform: rotate(-3deg); opacity: 0.95; }
+
+  /* Buttons */
   #rie-waitlist .wl-btn {
-    display: inline-flex; align-items: center; justify-content: center;
-    min-height: 56px; padding: 16px 32px; border-radius: 999px;
-    background: var(--wl-accent); color: #FFFFFF;
-    font-family: var(--wl-sans); font-size: 17px; font-weight: 500; letter-spacing: 0.03em;
+    display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+    min-height: 52px; padding: 0 28px; border-radius: 999px;
+    background: var(--wl-ink); color: var(--wl-cream); border: 1px solid var(--wl-ink);
+    font-family: var(--wl-sans); font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase;
     text-decoration: none; text-align: center;
-    box-shadow: 0 10px 24px -12px rgba(150, 71, 91, 0.5);
-    transition: background-color 0.2s ease;
+    transition: background-color 0.2s ease, color 0.2s ease;
   }
-  #rie-waitlist .wl-btn:hover { background: var(--wl-accent-hover); color: #FFFFFF; }
-  #rie-waitlist .wl-btn--blush { background: var(--wl-blush); color: var(--wl-dark); box-shadow: none; }
-  #rie-waitlist .wl-btn--blush:hover { background: #F9D6DF; color: var(--wl-dark); }
+  #rie-waitlist .wl-btn:hover { background: var(--wl-ink-soft); color: var(--wl-cream); }
+  #rie-waitlist .wl-arrow { font-size: 14px; letter-spacing: 0; transition: transform 0.2s ease; }
+  #rie-waitlist .wl-btn:hover .wl-arrow, #rie-waitlist .wl-top a:hover .wl-arrow { transform: translate(2px, -2px); }
 
   /* Top bar */
-  #rie-waitlist .wl-top { border-bottom: 1px solid var(--wl-line); }
-  #rie-waitlist .wl-top .wl-wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; padding-top: 14px; padding-bottom: 14px; }
-  #rie-waitlist .wl-mark { font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; line-height: 1.3; color: var(--wl-ink); min-width: 0; }
-  #rie-waitlist .wl-mark small { display: block; font-size: 11px; font-weight: 500; letter-spacing: 0.18em; color: var(--wl-accent-text); margin-top: 3px; }
-  #rie-waitlist .wl-top a { display: none; font-size: 15px; font-weight: 500; white-space: nowrap; }
+  #rie-waitlist .wl-top { background: var(--wl-oat); border-bottom: 1px solid var(--wl-line); }
+  #rie-waitlist .wl-top .wl-wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; padding-top: 12px; padding-bottom: 12px; }
+  #rie-waitlist .wl-mark { font-family: var(--wl-display); font-size: 24px; line-height: 1; letter-spacing: 0.04em; text-transform: uppercase; color: var(--wl-ink); min-width: 0; }
+  #rie-waitlist .wl-mark small { display: block; margin-top: 4px; font-family: var(--wl-sans); font-size: 10px; font-weight: 700; letter-spacing: 0.28em; color: var(--wl-muted); }
+  #rie-waitlist .wl-top a { display: none; align-items: center; gap: 10px; min-height: 42px; padding: 0 18px; border: 1px solid var(--wl-ink); border-radius: 999px; font-size: 11px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; text-decoration: none; white-space: nowrap; transition: background-color 0.2s ease, color 0.2s ease; }
+  #rie-waitlist .wl-top a:hover { background: var(--wl-ink); color: var(--wl-cream); }
   @media (min-width: 640px) {
-    #rie-waitlist .wl-mark { font-size: 17px; letter-spacing: 0.2em; }
-    #rie-waitlist .wl-top a { display: inline; }
+    #rie-waitlist .wl-mark { font-size: 30px; }
+    #rie-waitlist .wl-top a { display: inline-flex; }
   }
 
-  /* Hero */
-  #rie-waitlist .wl-hero { padding: 32px 0 64px; }
-  #rie-waitlist .wl-hero-grid { display: grid; gap: 40px; align-items: start; }
-  #rie-waitlist .wl-pill { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: var(--wl-accent-soft); color: var(--wl-accent-text); font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 20px; }
-  #rie-waitlist .wl-perks { display: grid; gap: 12px; margin-top: 26px; max-width: 540px; }
-  #rie-waitlist .wl-perks li { display: grid; grid-template-columns: 24px 1fr; gap: 12px; align-items: start; }
-  #rie-waitlist .wl-perks svg { width: 22px; height: 22px; color: var(--wl-accent); margin-top: 3px; }
-
-  /* Form card */
+  /* Hero + form */
+  #rie-waitlist .wl-hero { background: var(--wl-oat); padding: 44px 0 80px; }
+  #rie-waitlist .wl-hero-grid { display: grid; gap: 44px; align-items: start; }
+  #rie-waitlist .wl-pill { display: inline-flex; align-items: center; padding: 8px 14px; border-radius: 999px; background: var(--wl-butter); color: var(--wl-ink); font-size: 10px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; margin-bottom: 22px; }
+  #rie-waitlist .wl-hero .wl-lead { font-size: 17px; margin-top: 22px; }
+  #rie-waitlist .wl-perks { display: grid; gap: 12px; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--wl-line); max-width: 540px; }
+  #rie-waitlist .wl-perks li { display: grid; grid-template-columns: 36px 1fr; gap: 14px; align-items: center; font-size: 15px; font-weight: 600; color: var(--wl-ink); }
+  #rie-waitlist .wl-perks svg { width: 36px; height: 36px; padding: 8px; border-radius: 50%; background: var(--wl-blush); color: var(--wl-ink); }
   #rie-waitlist #wl-join { scroll-margin-top: 16px; }
-  #rie-waitlist .wl-card { position: relative; padding: 30px 22px 24px; background: var(--wl-surface); border: 1px solid var(--wl-line); border-radius: 24px; box-shadow: 0 24px 48px -32px rgba(42, 32, 27, 0.4); overflow: hidden; }
-  #rie-waitlist .wl-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 6px; background: var(--wl-accent); }
-  #rie-waitlist .wl-card-sub { font-size: 15px; color: var(--wl-ink-soft); margin: 6px 0 18px; }
-  #rie-waitlist .wl-form-slot { min-height: 320px; display: flex; align-items: center; justify-content: center; padding: 20px; text-align: center; border: 2px dashed #C9A84A; border-radius: 16px; background: #FFF6DC; color: #3D2C00; font-size: 15px; }
+  #rie-waitlist .wl-card { padding: 30px 22px 22px; background: #FFFFFF; border: 1px solid var(--wl-line); border-radius: 22px; box-shadow: 0 24px 48px -36px rgba(11, 11, 11, 0.35); }
+  #rie-waitlist .wl-card-sub { font-size: 14px; color: var(--wl-muted); margin: 8px 0 18px; }
+  #rie-waitlist .wl-form-slot { min-height: 320px; display: flex; align-items: center; justify-content: center; padding: 20px; text-align: center; border: 2px dashed var(--wl-rose); border-radius: 16px; background: var(--wl-blush-soft); color: var(--wl-ink); font-size: 15px; font-weight: 600; }
 
-  /* What the Blueprint is */
+  /* What it is: black education section */
+  #rie-waitlist .wl-dark { background: var(--wl-ink); color: var(--wl-cream); }
+  #rie-waitlist .wl-dark .wl-kicker { color: rgba(251, 248, 246, 0.6); }
+  #rie-waitlist .wl-dark .wl-h2 { color: var(--wl-cream); }
+  #rie-waitlist .wl-dark .wl-h2 em { background: none; padding: 0; color: var(--wl-blush); }
+  #rie-waitlist .wl-dark .wl-lead, #rie-waitlist .wl-dark .wl-note { color: rgba(251, 248, 246, 0.75); }
   #rie-waitlist .wl-weeks { display: grid; gap: 12px; }
-  #rie-waitlist .wl-weeks li { display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: center; padding: 16px 20px; background: var(--wl-surface); border: 1px solid var(--wl-line); border-radius: 16px; font-size: 18px; font-weight: 500; line-height: 1.3; }
-  #rie-waitlist .wl-weeks li:nth-child(even) { background: var(--wl-accent-soft); border-color: #F2C9D3; }
-  #rie-waitlist .wl-weeks span { font-family: var(--wl-serif); font-style: italic; font-weight: 500; font-size: 28px; line-height: 1; color: var(--wl-accent); min-width: 2ch; }
-  #rie-waitlist .wl-note { margin-top: 22px; color: var(--wl-ink-soft); max-width: 700px; }
+  #rie-waitlist .wl-weeks li { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: center; min-height: 72px; padding: 16px 20px; background: var(--wl-cream); border-radius: 18px; color: var(--wl-ink); font-family: var(--wl-display); font-size: 26px; line-height: 1; letter-spacing: 0.01em; text-transform: uppercase; }
+  #rie-waitlist .wl-weeks li:nth-child(even) { background: var(--wl-blush); }
+  #rie-waitlist .wl-weeks span { font-size: 40px; line-height: 0.9; min-width: 2ch; }
+  #rie-waitlist .wl-note { margin-top: 24px; max-width: 700px; }
 
-  /* Proof */
-  #rie-waitlist .wl-proof { columns: 1; column-gap: 20px; }
-  #rie-waitlist .wl-proof figure { break-inside: avoid; -webkit-column-break-inside: avoid; margin: 0 0 20px; padding: 12px; background: #111111; border-radius: 22px; }
-  #rie-waitlist .wl-proof img { width: 100%; height: auto; border-radius: 14px; }
+  /* Proof as polaroids */
+  #rie-waitlist .wl-blush-bg { background: var(--wl-blush-soft); }
+  #rie-waitlist .wl-proof { columns: 1; column-gap: 28px; padding: 6px 4px; }
+  #rie-waitlist .wl-proof figure { break-inside: avoid; -webkit-column-break-inside: avoid; margin: 0 0 28px; padding: 10px 10px 30px; background: #FFFFFF; border: 1px solid var(--wl-blush); box-shadow: 0 12px 28px rgba(37, 32, 31, 0.14); }
+  #rie-waitlist .wl-proof figure:nth-child(4n+1) { transform: rotate(-1.6deg); }
+  #rie-waitlist .wl-proof figure:nth-child(4n+2) { transform: rotate(1.4deg); }
+  #rie-waitlist .wl-proof figure:nth-child(4n+3) { transform: rotate(-0.8deg); }
+  #rie-waitlist .wl-proof figure:nth-child(4n) { transform: rotate(1.8deg); }
+  #rie-waitlist .wl-proof img { width: 100%; height: auto; }
 
-  /* About */
-  #rie-waitlist .wl-about { display: grid; gap: 36px; align-items: center; }
-  #rie-waitlist .wl-about img { width: 100%; max-width: 400px; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 22px; background: #EADBCB; }
-  #rie-waitlist .wl-about p { color: var(--wl-ink-soft); }
-  #rie-waitlist .wl-about p + p { margin-top: 14px; }
+  /* About: tilted polaroid */
+  #rie-waitlist .wl-about { display: grid; gap: 56px; align-items: center; }
+  #rie-waitlist .wl-polaroid { width: 86%; max-width: 400px; margin: 0 auto; padding: 12px 12px 44px; background: #FFFFFF; border: 1px solid var(--wl-blush); box-shadow: 0 18px 40px rgba(37, 32, 31, 0.16); transform: rotate(-3deg); }
+  #rie-waitlist .wl-polaroid img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; background: #EFE9E1; }
+  #rie-waitlist .wl-about .wl-kicker { margin-bottom: 14px; }
+  #rie-waitlist .wl-about .wl-lead { margin-top: 22px; }
+  #rie-waitlist .wl-about p:not(.wl-kicker):not(.wl-lead) { color: var(--wl-muted); margin-top: 14px; }
 
   /* FAQ */
-  #rie-waitlist .wl-faq { max-width: 780px; }
+  #rie-waitlist .wl-faq { max-width: 820px; border-top: 1px solid var(--wl-line); }
   #rie-waitlist .wl-faq details { border-bottom: 1px solid var(--wl-line); }
-  #rie-waitlist .wl-faq details:first-of-type { border-top: 1px solid var(--wl-line); }
-  #rie-waitlist .wl-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; padding: 16px 0; cursor: pointer; list-style: none; font-size: 18px; font-weight: 500; }
+  #rie-waitlist .wl-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; padding: 18px 0; cursor: pointer; list-style: none; font-size: 16px; font-weight: 700; }
   #rie-waitlist .wl-faq summary::-webkit-details-marker { display: none; }
   #rie-waitlist .wl-faq summary::marker { content: ""; }
-  #rie-waitlist .wl-faq summary::after { content: "+"; flex: none; width: 32px; height: 32px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--wl-line); border-radius: 50%; font-size: 20px; color: var(--wl-accent); }
-  #rie-waitlist .wl-faq details[open] summary::after { content: "\2212"; }
-  #rie-waitlist .wl-faq-a { padding: 0 44px 20px 0; color: var(--wl-ink-soft); }
+  #rie-waitlist .wl-faq summary::after { content: "+"; flex: none; width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--wl-ink); border-radius: 50%; font-size: 18px; font-weight: 400; transition: background-color 0.2s ease, color 0.2s ease; }
+  #rie-waitlist .wl-faq details[open] summary::after { content: "\2212"; background: var(--wl-ink); color: var(--wl-cream); }
+  #rie-waitlist .wl-faq-a { padding: 0 52px 22px 0; color: var(--wl-muted); }
 
   /* Final + footer */
-  #rie-waitlist .wl-final { background: var(--wl-dark); color: var(--wl-dark-ink); text-align: center; }
-  #rie-waitlist .wl-final .wl-h2 { color: var(--wl-dark-ink); }
-  #rie-waitlist .wl-final .wl-h2 em { color: var(--wl-blush); }
-  #rie-waitlist .wl-final .wl-kicker { color: var(--wl-blush); }
-  #rie-waitlist .wl-final .wl-lead { color: #E6D9CC; max-width: 600px; margin: 16px auto 28px; }
-  #rie-waitlist .wl-final a:focus-visible { outline-color: var(--wl-dark-ink); }
-  #rie-waitlist .wl-footer { padding: 28px 0 40px; background: var(--wl-dark); border-top: 1px solid #47382F; color: #CDBDAF; font-size: 14px; }
-  #rie-waitlist .wl-footer a { color: #F1E2D4; }
-  #rie-waitlist .wl-footer p + p { margin-top: 8px; }
+  #rie-waitlist .wl-final { background: var(--wl-oat); text-align: center; }
+  #rie-waitlist .wl-final .wl-wrap { display: flex; flex-direction: column; align-items: center; gap: 18px; }
+  #rie-waitlist .wl-final .wl-lead { margin: 0 auto 8px; }
+  #rie-waitlist .wl-footer { padding: 56px 0 40px; background: var(--wl-ink); color: rgba(251, 248, 246, 0.7); font-size: 13px; }
+  #rie-waitlist .wl-footer .wl-mark { display: block; color: var(--wl-cream); margin-bottom: 26px; }
+  #rie-waitlist .wl-footer .wl-mark small { color: rgba(251, 248, 246, 0.55); }
+  #rie-waitlist .wl-footer p:first-of-type { padding-bottom: 22px; margin-bottom: 22px; border-bottom: 1px solid rgba(251, 248, 246, 0.14); }
+  #rie-waitlist .wl-footer a { color: var(--wl-cream); font-size: 11px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; text-decoration: none; }
+  #rie-waitlist .wl-footer a:hover { text-decoration: underline; }
+  #rie-waitlist .wl-footer p:first-of-type a { margin: 0 10px; }
+  #rie-waitlist .wl-footer p:first-of-type a:first-child { margin-left: 0; }
+  #rie-waitlist .wl-footer a:focus-visible { outline-color: var(--wl-cream); }
 
   @media (min-width: 640px) {
     #rie-waitlist .wl-card { padding: 36px 32px 28px; }
     #rie-waitlist .wl-weeks { grid-template-columns: 1fr 1fr; }
-    #rie-waitlist .wl-weeks li:nth-child(4n) { background: var(--wl-surface); border-color: var(--wl-line); }
-    #rie-waitlist .wl-weeks li:nth-child(4n+3) { background: var(--wl-accent-soft); border-color: #F2C9D3; }
+    #rie-waitlist .wl-weeks li:nth-child(4n) { background: var(--wl-cream); }
+    #rie-waitlist .wl-weeks li:nth-child(4n+3) { background: var(--wl-blush); }
+    #rie-waitlist .wl-proof { columns: 2; }
   }
   @media (min-width: 900px) {
-    #rie-waitlist .wl-wrap { padding: 0 32px; }
-    #rie-waitlist .wl-section { padding: 100px 0; }
-    #rie-waitlist .wl-hero { padding: 60px 0 100px; }
+    #rie-waitlist .wl-wrap { padding: 0 40px; }
+    #rie-waitlist .wl-section { padding: 120px 0; }
+    #rie-waitlist .wl-hero { padding: 72px 0 120px; }
     #rie-waitlist .wl-hero-grid { grid-template-columns: 1fr 1fr; gap: 64px; }
-    #rie-waitlist .wl-proof { columns: 2; }
-    #rie-waitlist .wl-about { grid-template-columns: 0.8fr 1.2fr; gap: 64px; }
+    #rie-waitlist .wl-about { grid-template-columns: 0.85fr 1.15fr; gap: 88px; }
+    #rie-waitlist .wl-polaroid { width: 100%; }
+  }
+  @media (min-width: 1000px) {
+    #rie-waitlist .wl-proof { columns: 3; }
   }
   @media (prefers-reduced-motion: reduce) { #rie-waitlist * { transition: none !important; } }
 </style>
@@ -183,7 +205,7 @@
   <header class="wl-top">
     <div class="wl-wrap">
       <span class="wl-mark">The Beauty Business Blueprint<small>with Cherie Bowen</small></span>
-      <a href="#wl-join">Join the waitlist</a>
+      <a href="#wl-join">Join the waitlist <span class="wl-arrow" aria-hidden="true">↗</span></a>
     </div>
   </header>
 
@@ -213,7 +235,7 @@
   </section>
 
   <!-- ======================= WHAT IT IS ======================= -->
-  <section class="wl-section wl-alt" aria-labelledby="wl-what-title">
+  <section class="wl-section wl-dark" aria-labelledby="wl-what-title">
     <div class="wl-wrap">
       <div class="wl-head">
         <p class="wl-kicker">What you are joining the waitlist for</p>
@@ -235,7 +257,7 @@
   </section>
 
   <!-- ======================= PROOF ======================= -->
-  <section class="wl-section" aria-labelledby="wl-proof-title">
+  <section class="wl-section wl-blush-bg" aria-labelledby="wl-proof-title">
     <div class="wl-wrap">
       <div class="wl-head">
         <p class="wl-kicker">Kind words</p>
@@ -254,10 +276,10 @@
   <!-- ======================= ABOUT ======================= -->
   <section class="wl-section wl-alt" aria-labelledby="wl-about-title">
     <div class="wl-wrap wl-about">
-      <img src="https://assets.cdn.filesafe.space/Bbgu3juruvS5c5OX3Azk/media/6ae3edc78201162be98cea56.jpg" alt="Cherie Bowen, owner of Rie Artistry, in a black blazer" width="1000" height="1250" loading="lazy">
+      <figure class="wl-polaroid"><img src="https://assets.cdn.filesafe.space/Bbgu3juruvS5c5OX3Azk/media/6ae3edc78201162be98cea56.jpg" alt="Cherie Bowen, owner of Rie Artistry, in a black blazer" width="1000" height="1250" loading="lazy"></figure>
       <div>
         <p class="wl-kicker">Your mentor</p>
-        <h2 id="wl-about-title" class="wl-h2">Hi, I’m Cherie.</h2>
+        <h2 id="wl-about-title" class="wl-h2">Hi, I’m <span class="wl-swash">Cherie</span></h2>
         <p class="wl-lead">I’m Cherie Bowen, owner of Rie Artistry. I have built a six-figure beauty brand from scratch twice.</p>
         <p>In the Blueprint I share the same approach I use in my own business, and I will be honest with you about what to change. Join the waitlist and you will be the first to hear when the next round opens.</p>
       </div>
@@ -287,12 +309,13 @@
       <p class="wl-kicker">The Beauty Business Blueprint</p>
       <h2 id="wl-final-title" class="wl-h2">Ready when you are. <em>Save your place in line.</em></h2>
       <p class="wl-lead">Join the waitlist and be the first to know when the next round opens.</p>
-      <a class="wl-btn wl-btn--blush" href="#wl-join">Join the Waitlist</a>
+      <a class="wl-btn" href="#wl-join">Join the Waitlist <span class="wl-arrow" aria-hidden="true">↗</span></a>
     </div>
   </section>
 
   <footer class="wl-footer">
     <div class="wl-wrap">
+      <span class="wl-mark">The Beauty Business Blueprint<small>with Cherie Bowen</small></span>
       <p><a href="https://training.rieartistry.com/privacy-policy" target="_top">Privacy Policy</a> · <a href="https://training.rieartistry.com/terms" target="_top">Terms</a> · <a href="https://www.instagram.com/iamcherieb/" target="_blank" rel="noopener">Instagram @iamcherieb</a></p>
       <p>© 2026 Rie Artistry. Cherie’s business results are her own and are not a promise or guarantee of results for anyone else.</p>
     </div>
