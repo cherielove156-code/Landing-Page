@@ -39,7 +39,7 @@ Brows: Saturday & Monday, 9:00 AM to 5:00 PM
 **Contact**
 Phone: 561-562-9637
 Instagram: @thenailgoddesss_
-Location: Boca Raton, FL
+Location: Coral Springs, FL
 
 **Booking Policies**
 - **Cancellations & Rescheduling:** Please cancel or reschedule at least 24 hours before your appointment. Same-day cancellations or rescheduling are subject to a fee of 50% of the services booked.
@@ -47,7 +47,7 @@ Location: Boca Raton, FL
 - **No Call / No Show:** No call, no-show appointments will be charged the full cost of the scheduled services, sent via invoice.
 - **VIP Appointments:** Appointments before 10 AM or after 6 PM are an additional $30.
 - **No Extra Guests:** No extra guests are allowed. Please come alone.
-- **Current Nails On?** If you currently have nails on, please book a soak-off as an add-on.
+- **Current Nails On?** New clients with nails done by another nail tech, please book a soak-off as an add-on to your service.
 
 *By booking, you agree to all policies. Thank you for understanding!*
 

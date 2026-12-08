@@ -15,7 +15,7 @@ Instagram bio.
 - Experience: 9 years, fully licensed nail specialist
 - Instagram: @thenailgoddesss_ (display name "Mickeey | Licensed Full Specialist✨")
 - Phone: 561-562-9637
-- Location: Boca Raton, FL
+- Location: Coral Springs, FL
 - Hours: Nails Tue–Fri 10am–6pm; Brows Sat & Mon 9am–5pm
 - Services seen on her IG: acrylic full sets, structured gel manicures, gel
   manicures, acrylic soak-offs, nail art / seasonal designs, before & afters
@@ -29,7 +29,7 @@ Instagram bio.
 - No call/no-show: charged the full cost of the scheduled services, sent via
   invoice.
 - VIP appointments (after 6 PM or before 10 AM): $30 extra.
-- If you currently have nails on, book a soak-off as an add-on.
+- New clients with nails done by another nail tech: book a soak-off as an add-on.
 
 ## Colors (chosen by Mickey)
 White, black, silver, gray. Do NOT use the cream/brown or teal from the inspo.
