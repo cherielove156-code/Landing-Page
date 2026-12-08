@@ -1,6 +1,6 @@
 # Rie Artistry · Main website
 
-A one-page website for rieartistry.com: services and prices, booking policies, About Cherie, training, and your Acuity booking calendar built into the page.
+A one-page website for rieartistry.com: services and prices, booking policies, About Cherie, training, and links to your Acuity booking page.
 
 Plain HTML and CSS with a little JavaScript. No build step. Open `index.html` in a browser to preview it.
 
@@ -17,9 +17,9 @@ Plain HTML and CSS with a little JavaScript. No build step. Open `index.html` in
 
 ## Booking
 
-- Every service's ↗ button opens that exact service in the Acuity calendar at the bottom of the page. If JavaScript is off, it opens Acuity in a new tab instead.
-- Booking IDs come from your Acuity page. **If you change a price or add a service in Acuity, update it in `index.html` too.** Search for the service name.
-- The calendar is Acuity's standard embed (`owner=16016506`).
+- The Book section shows your booking policies, a note asking clients to read them, and an **Open booking calendar** button that opens your Acuity page (rieartistry.as.me) in a new tab.
+- Every service's ↗ button opens that exact service on Acuity in a new tab.
+- Booking IDs come from your Acuity page (`owner=16016506`). **If you change a price or add a service in Acuity, update it in `index.html` too.** Search for the service name.
 
 ## "Help me decide what to book" quiz
 
